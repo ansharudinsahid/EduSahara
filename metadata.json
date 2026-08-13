@@ -1,0 +1,6 @@
+{
+  "name": "EduSahara",
+  "description": "Platform Pembelajaran Literasi & Digital Interaktif dengan Materi, Soal-soal, Konten AR, dan Perpustakaan Video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

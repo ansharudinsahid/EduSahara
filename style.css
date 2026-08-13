@@ -1,0 +1,124 @@
+/* EduSahara - Static Vanilla CSS Custom Styles */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+:root {
+  --bg-color: #faf5ee;
+  --text-color: #3a302a;
+  --text-muted: #605850;
+  --primary-color: #c2652a;
+  --primary-hover: #8a4518;
+  --tertiary-color: #8c3c3c;
+  --surface-low: #f6f0e8;
+  --surface-card: #ffffff;
+  --border-color: #d8d0c8;
+}
+
+/* Dark Theme Overrides */
+html.dark {
+  --bg-color: #1a1512;
+  --text-color: #f5efe6;
+  --text-muted: #bdae9f;
+  --primary-color: #e07a3c;
+  --primary-hover: #f08c4e;
+  --tertiary-color: #d45d5d;
+  --surface-low: #26201b;
+  --surface-card: #2e2621;
+  --border-color: #423832;
+}
+
+html.dark body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+html.dark .bg-\[\#faf5ee\] {
+  background-color: #1a1512 !important;
+}
+
+html.dark .bg-\[\#f6f0e8\] {
+  background-color: #26201b !important;
+}
+
+html.dark .bg-white {
+  background-color: #2e2621 !important;
+  color: #f5efe6 !important;
+}
+
+html.dark .text-\[\#3a302a\] {
+  color: #f5efe6 !important;
+}
+
+html.dark .text-\[\#605850\] {
+  color: #bdae9f !important;
+}
+
+html.dark .border-\[\#d8d0c8\] {
+  border-color: #423832 !important;
+}
+
+html.dark .border-\[\#d8d0c8\]\/40,
+html.dark .border-\[\#d8d0c8\]\/50,
+html.dark .border-\[\#d8d0c8\]\/60 {
+  border-color: rgba(66, 56, 50, 0.6) !important;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6, .font-headline {
+  font-family: 'EB Garamond', serif;
+}
+
+.font-body {
+  font-family: 'Manrope', sans-serif;
+}
+
+.shadow-sahara, .shadow-soft {
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+}
+
+.pattern-dots {
+  background-image: radial-gradient(#d8d0c8 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+html.dark .pattern-dots {
+  background-image: radial-gradient(#423832 1px, transparent 1px);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}
